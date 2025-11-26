@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" role="img" aria-labelledby="titleH descH">
+  <title id="titleH">Chapterly logo — horizontal</title>
+  <desc id="descH">Chapterly logo with bookmark icon and wordmark.</desc>
+
+  <!-- Icon (bookmark with C) -->
+  <g transform="translate(16,12)">
+    <rect width="56" height="56" rx="12" fill="#facc15"/>
+    <path d="M14 10h28v36l-14-8-14 8z" fill="#ffffff"/>
+    <path d="M34 22h-8a6 6 0 1 0 0 12h8" fill="#facc15"/>
+  </g>
+
+  <!-- Wordmark -->
+  <g transform="translate(96,52)">
+    <!-- Baseline adjustment; using system sans-serif fallback -->
+    <text x="0" y="0" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial" font-weight="700" font-size="34" fill="#0f172a" letter-spacing="-0.5">
+      Chapterly
+    </text>
+  </g>
+</svg>
